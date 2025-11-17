@@ -16,4 +16,5 @@ We sometimes need to put up a banner on get.gov to inform our users about an eve
 ### 3. Call the right banner in [_includes/header.html](https://github.com/cisagov/get.gov/blob/main/_includes/header.html)
   * See the comment at https://github.com/cisagov/get.gov/blob/main/_includes/header.html#L8-L14 for name and placement.
 
-A PR where we've added a banner can be seen at https://github.com/cisagov/get.gov/commit/687ce21521be22859c4e69a0e572d57e9da389bc. 
+### 4. Make a PR
+  * A PR where we've added a banner can be seen at https://github.com/cisagov/get.gov/commit/687ce21521be22859c4e69a0e572d57e9da389bc. 
