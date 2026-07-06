@@ -53,7 +53,7 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | Utah (UT) | Law | [Utah Code Section 63A-16-110](https://le.utah.gov/xcode/Title63A/Chapter16/63A-16-S110.html?v=C63A-16-S110_2025032720250507) | Requirement as of July 1, 2025 | ~ | All Utah governmental entities must use authorized top-level domains (.gov, .edu, .mil) for websites and email addresses. |
 | Vermont (VT) | ~ | ~ | ~ | ~ | ~ |
 | Virginia (VA) | Bill | [HB707](https://lis.virginia.gov/bill-details/20261/HB707) | Effective July 1, 2027 | ~ | No public body shall maintain an official website with a domain other than .gov. Employee email addresses must use .gov domains. |
-| Washington (WA) | Law | [Senate Bill 5014](https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5014-S.SL.pdf?q=20260522131016) | July 1, 2027 | [SB 5014 - 2025-26](https://app.leg.wa.gov/billsummary?BillNumber=5014&Initiative=false&Year=2025) | County auditors must implement cybersecurity measures including adoption of .gov domains for election and voting systems by July 1, 2027. |
+| Washington (WA) | Law | [RCW 29A.12.210](https://apps.leg.wa.gov/rcw/default.aspx?cite=29A.12.210) | July 1, 2027 | [SB 5014 - 2025-26](https://app.leg.wa.gov/billsummary?BillNumber=5014&Initiative=false&Year=2025) | County auditors must implement cybersecurity measures including adoption of .gov domains for election and voting systems by July 1, 2027. |
 | West Virginia (WV) | ~ | ~ | ~ | ~ | ~ |
 | Wisconsin (WI) | ~ | ~ | ~ | ~ | ~ |
 | Wyoming (WY) | ~ | ~ | ~ | ~ | ~ |
