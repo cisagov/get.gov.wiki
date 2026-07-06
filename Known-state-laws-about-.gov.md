@@ -1,60 +1,60 @@
 This is a non-official compendium of state laws (and active bills) about .gov domains in the United States. It should not be treated as authoritative.
 
-| State/territory | Domain law link | Policy compliance date | Referenced bills or administrative code link | Notes pertaining to statutes, laws, or codes |
-| --- | --- | --- | --- | --- |
-| Alabama (AL) | ~ | ~ | ~ | ~ |
-| Alaska (AK) | ~ | ~ | ~ | ~ |
-| American Samoa (AS) | ~ | ~ | ~ | ~ |
-| Arizona (AZ) | ~ | ~ | ~ | ~ |
-| Arkansas (AR) | [Act 929](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT929.pdf) | January 1, 2027 | [Billtrack50](https://www.billtrack50.com/billdetail/1880082) | Municipal governments must use ".gov" domain extensions for their primary websites and email addresses, and state agencies must use either ".gov" or ".mil" domains. |
-| California (CA) | [AB1637](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1637) | January 1, 2029 | ~ | Requires local agencies to use ".gov" or ".ca.gov" domains for websites and email addresses. Noncompliant agencies must redirect to compliant domains. |
-| Colorado (CO) | ~ | ~ | ~ | ~ |
-| Connecticut (CT) | [2025PA-00044](https://www.cga.ct.gov/2025/act/pa/pdf/2025PA-00044-R00SB-00003-PA.pdf) | July 1, 2027 | ~ | By July 1, 2027, municipalities must register a ".gov" domain and redirect any existing websites to it or discontinue them. |
-| District of Columbia | ~ | ~ | ~ | ~ |
-| Delaware (DE) | ~ | ~ | ~ | ~ |
-| Florida (FL) | ~ | ~ | ~ | ~ |
-| Georgia (GA) | ~ | ~ | ~ | ~ |
-| Guam (GU) | [Domain Directive](https://otech.guam.gov/wp-otech-content/uploads/2016/10/GovGuam-Domain-Name-Directive-2007-01-01.pdf) | January 1, 2007 | ~ | Agencies must use "guam.gov" for domains and email addresses. Format: firstname.lastname@xxx.guam.gov. |
-| Hawaii (HI) | ~ | ~ | ~ | ~ |
-| Idaho (ID) | ~ | ~ | ~ | ~ |
-| Illinois (IL) | [Cyber Navigator Program](https://electionsgroup.com/resource/illinois-cyber-navigator-program/) | No set deadline | ~ | Counties must transition to .gov domains and receive vulnerability scans. (No specific bill found.) |
-| Indiana (IN) | [SB0150](https://legiscan.com/IN/text/SB0150/2024) | No set deadline | ~ | After July 1, 2027, public entities connecting to state infrastructure must have an "in.gov" or ".gov" domain. |
-| Iowa (IA) | ~ | ~ | ~ | ~ |
-| Kansas (KS) | [HB2438](https://kslegislature.gov/b2025_26/documents/view-leg/?apn=b2025_26/ds_docs_li/supp_note_hb2438_02_0000.pdf) | In Session | ~ | Voter registration websites must use .gov domains or be approved by Secretary of State. Counties may incur costs for upgrades. |
-| Kentucky (KY) | ~ | ~ | ~ | ~ |
-| Louisiana (LA) | ~ | ~ | ~ | ~ |
-| Maine (ME) | ~ | ~ | ~ | ~ |
-| Maryland (MD) | ~ | ~ | ~ | ~ |
-| Massachusetts (MA) | ~ | ~ | ~ | ~ |
-| Michigan (MI) | ~ | ~ | ~ | ~ |
-| Minnesota (MN) | [Statute 471.3422](https://www.revisor.mn.gov/statutes/2024/cite/471.3422) | June 1, 2026 | ~ | Counties and municipalities administering absentee voting must use .gov domains by June 1, 2026. Full transition by June 1, 2028. |
-| Mississippi (MS) | ~ | ~ | ~ | ~ |
-| Missouri (MO) | ~ | ~ | ~ | ~ |
-| Montana (MT) | ~ | ~ | ~ | ~ |
-| Nebraska (NE) | ~ | ~ | ~ | ~ |
-| Nevada (NV) | ~ | ~ | ~ | ~ |
-| New Hampshire (NH) | ~ | ~ | ~ | ~ |
-| New Jersey (NJ) | ~ | ~ | ~ | ~ |
-| New Mexico (NM) | ~ | ~ | ~ | ~ |
-| New York (NY) | [S783](https://legislation.nysenate.gov/pdf/bills/2025/S783) | December 21, 2025 | [Billtrack50](https://www.billtrack50.com/billdetail/1548892) | State and municipal websites must use "ny.gov" domains. Population threshold for municipalities (1,500+). Hosting on another municipal ".gov" domain satisfies requirement. |
-| North Carolina (NC) | ~ | ~ | ~ | ~ |
-| North Dakota (ND) | ~ | ~ | ~ | ~ |
-| Northern Marina Island | ~ | ~ | ~ | ~ |
-| Ohio (OH) | ~ | ~ | ~ | ~ |
-| Oklahoma (OK) | ~ | ~ | ~ | ~ |
-| Oregon (OR) | ~ | ~ | ~ | ~ |
-| Pennsylvania (PA) | ~ | In Session | [HB0474](https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0474/PN0457) | County boards of elections must maintain a website with a ".gov" domain. |
-| Puerto Rico (PR) | ~ | ~ | ~ | ~ |
-| Rhode Island (RI) | ~ | ~ | ~ | ~ |
-| South Carolina (SC) | ~ | ~ | ~ | ~ |
-| South Dakota (SD) | ~ | ~ | ~ | ~ |
-| Tennessee (TN) | ~ | ~ | ~ | ~ |
-| Texas (TX) | ~ | ~ | ~ | ~ |
-| Utah (UT) | [Utah Code Section 63A-16-110](https://le.utah.gov/xcode/Title63A/Chapter16/63A-16-S110.html?v=C63A-16-S110_2025032720250507) | Requirement as of July 1, 2025 | ~ | All Utah governmental entities must use authorized top-level domains (.gov, .edu, .mil) for websites and email addresses. |
-| Vermont (VT) | ~ | ~ | ~ | ~ |
-| Virginia (VA) | [HB707](https://lis.virginia.gov/bill-details/20261/HB707) | Effective July 1, 2027 | ~ | No public body shall maintain an official website with a domain other than .gov. Employee email addresses must use .gov domains. |
-| Washington (WA) | [Senate Bill 5014](https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5014-S.SL.pdf?q=20260522131016) | July 1, 2027 | [Bill Summary](https://app.leg.wa.gov/billsummary?BillNumber=5014&Initiative=false&Year=2025) | County auditors must implement cybersecurity measures including adoption of .gov domains for election and voting systems by July 1, 2027. |
-| West Virginia (WV) | ~ | ~ | ~ | ~ |
-| Wisconsin (WI) | ~ | ~ | ~ | ~ |
-| Wyoming (WY) | ~ | ~ | ~ | ~ |
-| U.S Virgin Islands (VI) | ~ | ~ | ~ | ~ |
+| State/territory | Type | Domain law link | Policy compliance date | Referenced bills or administrative code link | Notes pertaining to statutes, laws, or codes |
+| --- | --- | --- | --- | --- | --- |
+| Alabama (AL) | ~ | ~ | ~ | ~ | ~ |
+| Alaska (AK) | ~ | ~ | ~ | ~ | ~ |
+| American Samoa (AS) | ~ | ~ | ~ | ~ | ~ |
+| Arizona (AZ) | ~ | ~ | ~ | ~ | ~ |
+| Arkansas (AR) | Law | [Act 929](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT929.pdf) | January 1, 2027 | [Billtrack50](https://www.billtrack50.com/billdetail/1880082) | Municipal governments must use ".gov" domain extensions for their primary websites and email addresses, and state agencies must use either ".gov" or ".mil" domains. |
+| California (CA) | Law | [AB1637](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1637) | January 1, 2029 | ~ | Requires local agencies to use ".gov" or ".ca.gov" domains for websites and email addresses. Noncompliant agencies must redirect to compliant domains. |
+| Colorado (CO) | ~ | ~ | ~ | ~ | ~ |
+| Connecticut (CT) | Law | [2025PA-00044](https://www.cga.ct.gov/2025/act/pa/pdf/2025PA-00044-R00SB-00003-PA.pdf) | July 1, 2027 | ~ | By July 1, 2027, municipalities must register a ".gov" domain and redirect any existing websites to it or discontinue them. |
+| District of Columbia | ~ | ~ | ~ | ~ | ~ |
+| Delaware (DE) | ~ | ~ | ~ | ~ | ~ |
+| Florida (FL) | ~ | ~ | ~ | ~ | ~ |
+| Georgia (GA) | ~ | ~ | ~ | ~ | ~ |
+| Guam (GU) | ~ | [Domain Directive](https://otech.guam.gov/wp-otech-content/uploads/2016/10/GovGuam-Domain-Name-Directive-2007-01-01.pdf) | January 1, 2007 | ~ | Agencies must use "guam.gov" for domains and email addresses. Format: firstname.lastname@xxx.guam.gov. |
+| Hawaii (HI) | ~ | ~ | ~ | ~ | ~ |
+| Idaho (ID) | ~ | ~ | ~ | ~ | ~ |
+| Illinois (IL) | ~ | [Cyber Navigator Program](https://electionsgroup.com/resource/illinois-cyber-navigator-program/) | No set deadline | ~ | Counties must transition to .gov domains and receive vulnerability scans. (No specific bill found.) |
+| Indiana (IN) | ~ | [SB0150](https://legiscan.com/IN/text/SB0150/2024) | No set deadline | ~ | After July 1, 2027, public entities connecting to state infrastructure must have an "in.gov" or ".gov" domain. |
+| Iowa (IA) | ~ | ~ | ~ | ~ | ~ |
+| Kansas (KS) | ~ | [HB2438](https://kslegislature.gov/b2025_26/documents/view-leg/?apn=b2025_26/ds_docs_li/supp_note_hb2438_02_0000.pdf) | In Session | ~ | Voter registration websites must use .gov domains or be approved by Secretary of State. Counties may incur costs for upgrades. |
+| Kentucky (KY) | ~ | ~ | ~ | ~ | ~ |
+| Louisiana (LA) | ~ | ~ | ~ | ~ | ~ |
+| Maine (ME) | ~ | ~ | ~ | ~ | ~ |
+| Maryland (MD) | ~ | ~ | ~ | ~ | ~ |
+| Massachusetts (MA) | ~ | ~ | ~ | ~ | ~ |
+| Michigan (MI) | ~ | ~ | ~ | ~ | ~ |
+| Minnesota (MN) | Law | [Statute 471.3422](https://www.revisor.mn.gov/statutes/2024/cite/471.3422) | June 1, 2026 | ~ | Counties and municipalities administering absentee voting must use .gov domains by June 1, 2026. Full transition by June 1, 2028. |
+| Mississippi (MS) | ~ | ~ | ~ | ~ | ~ |
+| Missouri (MO) | ~ | ~ | ~ | ~ | ~ |
+| Montana (MT) | ~ | ~ | ~ | ~ | ~ |
+| Nebraska (NE) | ~ | ~ | ~ | ~ | ~ |
+| Nevada (NV) | ~ | ~ | ~ | ~ | ~ |
+| New Hampshire (NH) | ~ | ~ | ~ | ~ | ~ |
+| New Jersey (NJ) | ~ | ~ | ~ | ~ | ~ |
+| New Mexico (NM) | ~ | ~ | ~ | ~ | ~ |
+| New York (NY) | Law | [S783](https://legislation.nysenate.gov/pdf/bills/2025/S783) | December 21, 2025 | [Billtrack50](https://www.billtrack50.com/billdetail/1548892) | State and municipal websites must use "ny.gov" domains. Population threshold for municipalities (1,500+). Hosting on another municipal ".gov" domain satisfies requirement. |
+| North Carolina (NC) | ~ | ~ | ~ | ~ | ~ |
+| North Dakota (ND) | ~ | ~ | ~ | ~ | ~ |
+| Northern Marina Island | ~ | ~ | ~ | ~ | ~ |
+| Ohio (OH) | ~ | ~ | ~ | ~ | ~ |
+| Oklahoma (OK) | ~ | ~ | ~ | ~ | ~ |
+| Oregon (OR) | ~ | ~ | ~ | ~ | ~ |
+| Pennsylvania (PA) | Bill | ~ | In Session | [HB0474](https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0474/PN0457) | County boards of elections must maintain a website with a ".gov" domain. |
+| Puerto Rico (PR) | ~ | ~ | ~ | ~ | ~ |
+| Rhode Island (RI) | ~ | ~ | ~ | ~ | ~ |
+| South Carolina (SC) | ~ | ~ | ~ | ~ | ~ |
+| South Dakota (SD) | ~ | ~ | ~ | ~ | ~ |
+| Tennessee (TN) | ~ | ~ | ~ | ~ | ~ |
+| Texas (TX) | ~ | ~ | ~ | ~ | ~ |
+| Utah (UT) | Law | [Utah Code Section 63A-16-110](https://le.utah.gov/xcode/Title63A/Chapter16/63A-16-S110.html?v=C63A-16-S110_2025032720250507) | Requirement as of July 1, 2025 | ~ | All Utah governmental entities must use authorized top-level domains (.gov, .edu, .mil) for websites and email addresses. |
+| Vermont (VT) | ~ | ~ | ~ | ~ | ~ |
+| Virginia (VA) | Bill | [HB707](https://lis.virginia.gov/bill-details/20261/HB707) | Effective July 1, 2027 | ~ | No public body shall maintain an official website with a domain other than .gov. Employee email addresses must use .gov domains. |
+| Washington (WA) | Law | [Senate Bill 5014](https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5014-S.SL.pdf?q=20260522131016) | July 1, 2027 | [Bill Summary](https://app.leg.wa.gov/billsummary?BillNumber=5014&Initiative=false&Year=2025) | County auditors must implement cybersecurity measures including adoption of .gov domains for election and voting systems by July 1, 2027. |
+| West Virginia (WV) | ~ | ~ | ~ | ~ | ~ |
+| Wisconsin (WI) | ~ | ~ | ~ | ~ | ~ |
+| Wyoming (WY) | ~ | ~ | ~ | ~ | ~ |
+| U.S Virgin Islands (VI) | ~ | ~ | ~ | ~ | ~ |
