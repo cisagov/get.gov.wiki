@@ -14,7 +14,7 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | Delaware (DE) | ~ | ~ | ~ | ~ | ~ |
 | Florida (FL) | ~ | ~ | ~ | ~ | ~ |
 | Georgia (GA) | ~ | ~ | ~ | ~ | ~ |
-| Guam (GU) | ~ | [Domain Directive](https://otech.guam.gov/wp-otech-content/uploads/2016/10/GovGuam-Domain-Name-Directive-2007-01-01.pdf) | January 1, 2007 | ~ | Agencies must use "guam.gov" for domains and email addresses. Format: firstname.lastname@xxx.guam.gov. |
+| Guam (GU) | ~ | ~ | ~ | ~ | ~ |
 | Hawaii (HI) | ~ | ~ | ~ | ~ | ~ |
 | Idaho (ID) | ~ | ~ | ~ | ~ | ~ |
 | Illinois (IL) | ~ | [Cyber Navigator Program](https://electionsgroup.com/resource/illinois-cyber-navigator-program/) | No set deadline | ~ | Counties must transition to .gov domains and receive vulnerability scans. (No specific bill found.) |
