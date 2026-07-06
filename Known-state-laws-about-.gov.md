@@ -1,6 +1,6 @@
 This is a non-official compendium of state laws (and active bills) about .gov domains in the United States. It should not be treated as authoritative.
 
-| State/territory | Type | Domain law link | Policy compliance date | Referenced bills or administrative code link | Notes pertaining to statutes, laws, or codes |
+| State/territory | Type | Citation | Policy compliance date | Legislative history | Notes |
 | --- | --- | --- | --- | --- | --- |
 | Alabama (AL) | ~ | ~ | ~ | ~ | ~ |
 | Alaska (AK) | ~ | ~ | ~ | ~ | ~ |
