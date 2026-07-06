@@ -1,13 +1,13 @@
 This is a non-official compendium of state laws (and active bills) about .gov domains in the United States. It should not be treated as authoritative.
 
-| State/territory | Type | Citation | Policy compliance date | Legislative history | Notes |
+| State/territory | Type | Text/citation | Policy compliance date | Legislative history | Notes |
 | --- | --- | --- | --- | --- | --- |
 | Alabama (AL) | ~ | ~ | ~ | ~ | ~ |
 | Alaska (AK) | ~ | ~ | ~ | ~ | ~ |
 | American Samoa (AS) | ~ | ~ | ~ | ~ | ~ |
 | Arizona (AZ) | ~ | ~ | ~ | ~ | ~ |
-| Arkansas (AR) | Law | [Act 929](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT929.pdf) | January 1, 2027 | [HB1951](https://arkleg.state.ar.us/Bills/Detail?id=HB1951&ddBienniumSession=2025%2F2025R) | Municipal governments must use ".gov" domain extensions for their primary websites and email addresses, and state agencies must use either ".gov" or ".mil" domains. |
-| California (CA) | Law | [AB1637](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1637) | January 1, 2029 | ~ | Requires local agencies to use ".gov" or ".ca.gov" domains for websites and email addresses. Noncompliant agencies must redirect to compliant domains. |
+| Arkansas (AR) | Law | [Act 929](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT929.pdf) | January 1, 2027 | [HB1951 - To set forth authorized domain extensions for higher education and government websites](https://arkleg.state.ar.us/Bills/Detail?id=HB1951&ddBienniumSession=2025%2F2025R) | Municipal governments must use ".gov" domain extensions for their primary websites and email addresses, and state agencies must use either ".gov" or ".mil" domains. |
+| California (CA) | Law | [AB1637](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1637) | January 1, 2029 | [AB-1637 Local government: internet websites and email addresses](https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202320240AB1637) | Requires local agencies to use ".gov" or ".ca.gov" domains for websites and email addresses. Noncompliant agencies must redirect to compliant domains. |
 | Colorado (CO) | ~ | ~ | ~ | ~ | ~ |
 | Connecticut (CT) | Law | [2025PA-00044](https://www.cga.ct.gov/2025/act/pa/pdf/2025PA-00044-R00SB-00003-PA.pdf) | July 1, 2027 | ~ | By July 1, 2027, municipalities must register a ".gov" domain and redirect any existing websites to it or discontinue them. |
 | District of Columbia | ~ | ~ | ~ | ~ | ~ |
