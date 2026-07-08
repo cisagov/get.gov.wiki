@@ -17,7 +17,7 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | Guam (GU) | ~ | ~ | ~ | ~ | ~ |
 | Hawaii (HI) | ~ | ~ | ~ | ~ | ~ |
 | Idaho (ID) | ~ | ~ | ~ | ~ | ~ |
-| Illinois (IL) | ~ | [Cyber Navigator Program](https://electionsgroup.com/resource/illinois-cyber-navigator-program/) | No set deadline | ~ | Counties must transition to .gov domains and receive vulnerability scans. (No specific bill found.) |
+| Illinois (IL) | ~ | [10 Ill. Comp. Stat. 5/1-18](https://www.ilga.gov/legislation/ILCS/details?MajorTopic=GOVERNMENT&Chapter=ELECTIONS&ActName=Election%20Code.&ActID=170&ChapterID=3&SeqStart=&&ChapAct=FullText) | 2022 | [Bill Status of SB0825](https://ilga.gov/Legislation/BillStatus?DocNum=825&GAID=16&DocTypeID=SB&LegId=133452&SessionID=110) | Each election authority maintaining a website shall begin utilizing a ".gov" website address and a ".gov" electronic mail address for each employee within one year of the effective date of the act (which was in 2021). |
 | Indiana (IN) | ~ | [SB0150](https://legiscan.com/IN/text/SB0150/2024) | No set deadline | ~ | After July 1, 2027, public entities connecting to state infrastructure must have an "in.gov" or ".gov" domain. |
 | Iowa (IA) | ~ | ~ | ~ | ~ | ~ |
 | Kansas (KS) | ~ | [HB2438](https://kslegislature.gov/b2025_26/documents/view-leg/?apn=b2025_26/ds_docs_li/supp_note_hb2438_02_0000.pdf) | In Session | ~ | Voter registration websites must use .gov domains or be approved by Secretary of State. Counties may incur costs for upgrades. |
