@@ -10,7 +10,7 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | California (CA) | Law | [Cal. Gov't Code § 50034](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=50034) | January 1, 2029 | [AB-1637 Local government: internet websites and email addresses](https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202320240AB1637) | Requires local agencies to use ".gov" or ".ca.gov" domains for websites and email addresses. Noncompliant agencies must redirect to compliant domains. |
 | Colorado (CO) | ~ | ~ | ~ | ~ | ~ |
 | Connecticut (CT) | Law | [Conn. Gen. Stat. § 7-101b (2026)](https://www.cga.ct.gov/2026/sup/chap_097.htm) | July 1, 2027 | [Substitute for S.B. No. 3: An act concerning consumer protection and safety](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=SB+3) | By July 1, 2027, municipalities must register a ".gov" domain and redirect any existing websites to it or discontinue them. |
-| District of Columbia | ~ | ~ | ~ | ~ | ~ |
+| District of Columbia (DC) | ~ | ~ | ~ | ~ | ~ |
 | Delaware (DE) | ~ | ~ | ~ | ~ | ~ |
 | Florida (FL) | ~ | ~ | ~ | ~ | ~ |
 | Georgia (GA) | ~ | ~ | ~ | ~ | ~ |
