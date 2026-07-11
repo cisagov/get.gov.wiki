@@ -27,7 +27,7 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | Maryland (MD) | ~ | ~ | ~ | ~ | ~ |
 | Massachusetts (MA) | ~ | ~ | ~ | ~ | ~ |
 | Michigan (MI) | ~ | ~ | ~ | ~ | ~ |
-| Minnesota (MN) | Law | [Statute 471.3422](https://www.revisor.mn.gov/statutes/2024/cite/471.3422) | June 1, 2026 | ~ | Counties and municipalities administering absentee voting must use .gov domains by June 1, 2026. Full transition by June 1, 2028. |
+| Minnesota (MN) | Law | [Minn. Stat. § 471.3422 (2025)](https://www.revisor.mn.gov/statutes/cite/471.3422) | June 1, 2026 | [HF 4772 Elections policy and finance bill](https://www.revisor.mn.gov/bills/93/2024/0/HF/4772/) | Counties and municipalities administering absentee voting must use .gov domains by June 1, 2026. Full transition by June 1, 2028. |
 | Mississippi (MS) | ~ | ~ | ~ | ~ | ~ |
 | Missouri (MO) | ~ | ~ | ~ | ~ | ~ |
 | Montana (MT) | ~ | ~ | ~ | ~ | ~ |
