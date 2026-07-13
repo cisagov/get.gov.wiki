@@ -43,7 +43,7 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | Ohio (OH) | ~ | ~ | ~ | ~ | ~ |
 | Oklahoma (OK) | ~ | ~ | ~ | ~ | ~ |
 | Oregon (OR) | ~ | ~ | ~ | ~ | ~ |
-| Pennsylvania (PA) | Bill | ~ | In Session | [HB0474](https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0474/PN0457) | County boards of elections must maintain a website with a ".gov" domain. |
+| Pennsylvania (PA) | Bill | ~ | ~ | In the 2025-2026 regular session, [HB0474](https://www.palegis.us/legislation/bills/2025/hb474) and [HB1217](https://www.palegis.us/legislation/bills/2025/hb1217)| HB 474 (D-sponsored) and HB 1217 (R-sponsored) are two bills that would require county boards of elections to maintain a website with a .gov domain. |
 | Puerto Rico (PR) | ~ | ~ | ~ | ~ | ~ |
 | Rhode Island (RI) | ~ | ~ | ~ | ~ | ~ |
 | South Carolina (SC) | ~ | ~ | ~ | ~ | ~ |
