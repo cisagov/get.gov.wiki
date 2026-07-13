@@ -50,9 +50,10 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | South Dakota (SD) | ~ | ~ | ~ | ~ | ~ |
 | Tennessee (TN) | ~ | ~ | ~ | ~ | ~ |
 | Texas (TX) | ~ | ~ | ~ | ~ | ~ |
-| Utah (UT) | Law | [Utah Code Section 63A-16-110](https://le.utah.gov/xcode/Title63A/Chapter16/63A-16-S110.html?v=C63A-16-S110_2025032720250507) | Requirement as of July 1, 2025 | ~ | All Utah governmental entities must use authorized top-level domains (.gov, .edu, .mil) for websites and email addresses. |
+| Utah (UT) | Law | [Utah Code Section 63A-16-110](https://le.utah.gov/xcode/Title63A/Chapter16/63A-16-S110.html?v=C63A-16-S110_2025032720250507) | Requirement as of July 1, 2025 | [S.B. 127 Cybersecurity Amendments](https://le.utah.gov/~2023/bills/static/SB0127.html) (
+2023 general session) | Governmental entities must use authorized top-level domains (.gov, .edu, or .mil) for websites and email addresses. |
 | Vermont (VT) | ~ | ~ | ~ | ~ | ~ |
-| Virginia (VA) | Bill | HB707 | Effective July 1, 2027 | [HB707 State government; transaction of public business, prohibited website domains](https://lis.virginia.gov/bill-details/20261/HB707) | No public body shall maintain an official website with a domain other than .gov. Employee email addresses must use .gov domains. |
+| Virginia (VA) | Bill | ~ | ~ | [HB707 State government; transaction of public business, prohibited website domains](https://lis.virginia.gov/bill-details/20261/HB707) (2026 regular session) | "No public body shall maintain an official website for public use with a domain other than a .gov, .edu, or .museum domain." The bill passed the House but died in Senate committee.|
 | Washington (WA) | Law | [RCW 29A.12.210](https://apps.leg.wa.gov/rcw/default.aspx?cite=29A.12.210) | July 1, 2027 | [SB 5014 - 2025-26](https://app.leg.wa.gov/billsummary?BillNumber=5014&Initiative=false&Year=2025) | County auditors must implement cybersecurity measures including adoption of .gov domains for election and voting systems by July 1, 2027. |
 | West Virginia (WV) | ~ | ~ | ~ | ~ | ~ |
 | Wisconsin (WI) | ~ | ~ | ~ | ~ | ~ |
