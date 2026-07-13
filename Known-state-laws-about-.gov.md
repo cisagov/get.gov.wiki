@@ -39,7 +39,7 @@ This is a non-official compendium of state laws (and active bills) about .gov do
 | New York (NY) | Law | [N.Y. Gen. Mun. Law § 300 (2026)](https://www.nysenate.gov/legislation/laws/GMU/300) | February 28, 2026 | [Senate Bill S783](https://www.nysenate.gov/legislation/bills/2025/S783) (2025-2026 legislative session) | The websites of "municipal corporations" with a population greater than 1,500 must use a .gov domain (hosting on another municipality's domain is also allowed). SB S783 amended law that was [passed](https://www.nysenate.gov/legislation/bills/2023/S3353/amendment/A) in 2023-2024 legislative session, which originally went into effect [on](https://www.timeanddate.com/date/dateadded.html?m1=12&d1=21&y1=2024&type=add&ay=&am=&aw=&ad=180&rec=) June 19, 2025. |
 | North Carolina (NC) | ~ | ~ | ~ | ~ | ~ |
 | North Dakota (ND) | ~ | ~ | ~ | ~ | ~ |
-| Northern Marina Island | ~ | ~ | ~ | ~ | ~ |
+| Northern Mariana Island | ~ | ~ | ~ | ~ | ~ |
 | Ohio (OH) | ~ | ~ | ~ | ~ | ~ |
 | Oklahoma (OK) | ~ | ~ | ~ | ~ | ~ |
 | Oregon (OR) | ~ | ~ | ~ | ~ | ~ |
