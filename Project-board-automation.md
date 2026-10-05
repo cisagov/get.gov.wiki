@@ -59,7 +59,7 @@ administered by whoever holds org ownership at the time, which is the entire
 point of using an App instead of a token belonging to a person.
 
 1. `https://github.com/organizations/cisagov/settings/apps` → **New GitHub App**.
-2. **GitHub App name:** `cisagov project board bot` (must be unique across GitHub).
+2. **GitHub App name:** `dotgov team project board bot` (must be unique across GitHub).
 3. **Homepage URL:** the get.gov repo URL. Not used for anything.
 4. **Webhook:** untick **Active**. The App is never called inbound; leaving a
    webhook configured is an attack surface with no purpose.
