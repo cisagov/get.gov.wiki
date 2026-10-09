@@ -2,8 +2,11 @@ This page is the wiki companion to this repo's
 `.github/workflows/add-to-project.yml`, which keeps the [.gov Product Board](https://github.com/orgs/cisagov/projects/26)
 (org project 26) populated with new issues and pull requests from `cisagov/get.gov`. The built-in "Auto-add to project" workflow only covers one repository on the free plan, and that slot is used by `cisagov/manage.get.gov`. This replaces it for the second repository.
 
-Only items opened by cisagov org members are added. Items from outside contributors, and PRs opened from forks, are skipped rather than
-failed.
+Only items opened by cisagov org members are added, including members whose
+organization membership is private. Items from outside contributors, bots, and
+PRs opened from forks are skipped rather than failed. There is no override: the
+member check applies on every path, including a manual `workflow_dispatch`,
+which refuses rather than adds.
 
 The cisagov org owners are the app owners. Nothing is tied to an
 individual account by design — see "Ownership and rotation" at the end.
@@ -59,26 +62,37 @@ administered by whoever holds org ownership at the time, which is the entire
 point of using an App instead of a token belonging to a person.
 
 1. `https://github.com/organizations/cisagov/settings/apps` → **New GitHub App**.
-2. **GitHub App name:** `dotgov team project board bot` (must be unique across GitHub).
+2. **GitHub App name:** `dotgov team project board bot` (must be unique across
+   GitHub). The name is cosmetic — the workflow authenticates by Client ID,
+   never by name or slug — so the App can be renamed later without touching
+   anything in the repository.
 3. **Homepage URL:** the get.gov repo URL. Not used for anything.
 4. **Webhook:** untick **Active**. The App is never called inbound; leaving a
    webhook configured is an attack surface with no purpose.
-5. **Permissions** — grant exactly these three and nothing else:
+5. **Permissions** — grant exactly these four and nothing else:
 
    | Scope | Permission | Level | Why |
    | --- | --- | --- | --- |
    | Organization | Projects | Read and write | Add items to the board |
+   | Organization | Members | Read-only | Check whether an item's author is a cisagov member |
    | Repository | Issues | Read-only | Resolve an issue by number (manual/backfill path) |
    | Repository | Pull requests | Read-only | Same, for PRs |
 
    `Metadata: Read-only` is added automatically and cannot be removed.
+
+   `Members: Read-only` is the price of filtering by author at all. See "How the
+   member filter works" below for why no cheaper signal exists, and what it
+   costs you if the key leaks. **Adding this permission to an App that is
+   already installed requires an org owner to accept it on the installation**;
+   until they do, runs fail with a 302 from the membership check.
 
    Grant no write permission on repository contents, workflows, or
    administration. The workflow never needs them, and a token that cannot write
    code is a materially smaller problem if the private key leaks.
 
 6. **Where can this GitHub App be installed:** *Only on this account*.
-7. Create the App. Record the **App ID** from the resulting settings page.
+7. Create the App. Record the **Client ID** from the resulting settings page —
+   the string one (`Iv23f8do…`), not the numeric App ID shown beside it.
 
 ---
 
@@ -113,15 +127,22 @@ In `cisagov/get.gov` → **Settings** → **Secrets and variables** → **Action
 
 | Name | Tab | Value |
 | --- | --- | --- |
-| `PROJECT_BOT_APP_ID` | **Variables** | The numeric App ID from Step 1 |
+| `PROJECT_BOT_CLIENT_ID` | **Variables** | The **Client ID** from Step 1 — a string like `Iv23f8do…`, *not* the numeric App ID |
 | `PROJECT_BOT_PRIVATE_KEY` | **Secrets** | The full contents of the `.pem` file |
 
 Paste the PEM **including** the `-----BEGIN RSA PRIVATE KEY-----` and
 `-----END RSA PRIVATE KEY-----` lines and the trailing newline. A truncated key
 fails at signing time with an error that does not obviously point at the key.
 
-The App ID goes in Variables, not Secrets: it is not confidential, and keeping it
-visible means a failed run shows you which App it tried to use.
+The Client ID goes in Variables, not Secrets: GitHub states that neither the App
+ID nor the Client ID is a secret, and keeping it visible means a failed run shows
+which App it tried to use.
+
+**Client ID, not App ID.** A GitHub App carries both — a numeric App ID and a
+Client ID string such as `Iv23f8do…`, side by side on the settings page. Either
+can issue the JWT, but the action's `app-id` input is deprecated in favor of
+`client-id`, so this setup uses the Client ID. Putting the numeric App ID in
+this variable will not work.
 
 ---
 
@@ -175,7 +196,8 @@ GitHub account edit these instructions.
 ## Step 6 — Smoke test
 
 1. Actions → **Add new issues and PRs to the .gov Product Board** → **Run workflow**, with
-   `item_number` set to any existing issue number.
+   `item_number` set to an existing issue number **opened by a cisagov member**
+   (a non-member's number is refused by design — that is step 8).
 2. Confirm the run succeeds and the item appears on the board.
 3. Re-run with the same number. It should succeed again and **not** create a
    duplicate — that confirms the idempotency the weekly sweep depends on.
@@ -188,40 +210,79 @@ GitHub account edit these instructions.
    axes and this should hold, but it is unverified. If step 1 fails with
    `Resource not accessible by integration`, remove the `repositories:` line and
    rely on keeping the App installation narrow instead.
-6. **Test the author filter both ways.** From an account that is not a cisagov
-   member, open an issue and confirm the run is *skipped*, not failed. Then
-   confirm an item from a member with **private** org membership still lands.
+6. **Confirm a fork PR is skipped, not failed.** From an account without push
+   access, open a PR from a fork and check that the run shows as skipped.
+7. **Test the member filter in both directions — this is the step that matters.**
+   Have a member with **private** organization membership open an issue and
+   confirm it lands. That is the exact case the first version of this workflow
+   dropped. Then have a non-member open one and confirm the run *succeeds* while
+   logging `... is not a cisagov member` and adding nothing.
+8. **Confirm the manual path refuses too.** Dispatch with a non-member's issue
+   number and confirm the run *fails* with `Refusing to add it to the board`.
 
 Failure signatures worth recognising:
 
 | Symptom | Likely cause |
 | --- | --- |
-| Token step fails immediately | PEM truncated, or App ID mismatch |
+| Token step fails immediately | PEM truncated, or `PROJECT_BOT_CLIENT_ID` holds the numeric App ID instead of the Client ID string |
 | `Could not resolve to a node with the global id` | `PROJECT_ID` still a placeholder or wrong |
 | `Resource not accessible by integration` | Missing `Organization → Projects: Read and write`, App not installed on the repo, or the `repositories:` scoping stripped the org-level grant |
 | Runs succeed, board unchanged | App cannot see the board's contents — check whether the board was switched to private (see the prerequisite section) |
-| Job shows as **skipped**, not failed | Author filter rejected it: not `MEMBER`/`OWNER` |
-| A known member's items are skipped | Private org membership, or `author_association` missing from the payload — see below |
+| Job shows as **skipped**, not failed | Fork PR — expected. Issues should never skip; if one does, the job condition is wrong |
+| Run succeeds, logs `is not a cisagov member` | Working as designed — an `issues`/`pull_request` event from a non-member |
+| `workflow_dispatch` fails with `Refusing to add it` | Working as designed — that item's author is not a member; there is no override |
+| `Unexpected HTTP 302 ... checking membership` | The App lost `Organization → Members: Read-only`, or the permission was never accepted on the installation |
+| A known member's items are not added | Confirm with `gh api orgs/cisagov/members/<login>` — 404 means GitHub does not consider them a member |
 
-### Caveat on `author_association`
+### How the member filter works
 
-The filter reads `author_association` straight from the webhook payload, which
-costs no API call and needs no extra App permission. Two things about it I could
-not confirm, and both fail *silently* by skipping the run rather than erroring:
+Each run asks GitHub directly whether the item's author is a cisagov member:
 
-1. **Private org membership.** Whether a member who has set their cisagov
-   membership to private still reports as `MEMBER` in the payload is unverified.
-   If they report `CONTRIBUTOR` instead, their items are dropped.
-2. **Payload longevity.** GitHub removed `author_association` from some Events
-   API payloads in October 2025. That deprecation was scoped to the Events API
-   rather than webhook deliveries, and the field is still present for issue and
-   PR webhooks — but the direction of travel is worth knowing. If it ever
-   disappears, every run skips and nothing alerts you.
+```
+GET /orgs/cisagov/members/<login>
+  204 -> member (public OR private)
+  404 -> not a member
+```
 
-Settle both during the smoke test. If either bites, the fallback is an API-based
-membership check, which means adding `Organization → Members: Read-only` to the
-App — a fourth permission on a credential that currently cannot do anything but
-move items onto a board.
+**Why not the webhook's own `author_association` field?** Because it cannot
+answer the question. It reflects the author's *publicly visible* relationship to
+the repository, so a member whose organization visibility is set to private is
+reported as `CONTRIBUTOR` — which is also what an outside person gets once
+anything of theirs has been merged.
+
+The first version of this workflow filtered on `author_association in (OWNER,
+MEMBER)` and therefore dropped every item from a private-membership member,
+while continuing to work for the one person who had deployed and tested it. Do
+not reintroduce that filter.
+
+**No manual override.** All four triggers apply the check. A
+`workflow_dispatch` naming a non-member's item fails the run with an error
+naming the author, rather than quietly doing nothing, so an operator who asked
+for a specific number gets a clear answer. There is no supported way to put a
+non-member's item on the board with this workflow — add it by hand from the
+project UI if you ever need to.
+
+**Failure behaviour.** 204 and 404 are the only responses treated as an answer.
+Anything else — notably **302**, which means the caller is not seen as an org
+member at all — aborts the run rather than being read as "not a member." That
+stops a permission regression from silently emptying the board. A genuine
+non-member skip writes a `::notice::` to the run log naming the author, so "why
+didn't this appear" is a ten-second check.
+
+**Bots.** `dependabot[bot]` is not an org member, so dependency PRs do not reach
+the board. If you want them, add the login to `ALLOWED_BOTS` at the top of the
+collect step in the workflow.
+
+**Cost of the permission.** `Organization → Members: Read-only` lets the
+credential enumerate org membership *including members who deliberately
+concealed it*. It is read-only and the App holds nothing else of consequence,
+but that is a real widening from the original three permissions: a stolen key
+now discloses who works with cisagov privately. Weigh that when rotating, and
+remove the permission if the member filter is ever dropped.
+
+**Volume.** One extra API call per issue or PR event. The weekly sweep
+deduplicates authors first, so a week of items from four people costs four calls
+rather than one per item.
 
 ---
 
